@@ -1,4 +1,4 @@
 Welcome to the MTG wiki!
-Homebrew
-Wine 
-MTGO extcution
+Homebrew  
+Wine     
+MTGO execution
